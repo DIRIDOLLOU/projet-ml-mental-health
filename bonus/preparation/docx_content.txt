@@ -1,0 +1,84 @@
+Projet de Machine Learning
+Titre :
+ 
+Application pour 
+la 
+détection précoce d
+’une 
+dépression
+.
+Descriptif
+La dépression est un trouble de santé mentale majeure qui affecte le fonctionnement cognitif, émotionnel et comportemental des individus. Elle peut être diagnostiquée lors d’
+un entretien clinique 
+mené 
+par un professionnel de santé
+, parfois complété 
+par un questionnaire psychométrique. 
+Certaines données comportementales sont mesurables et peuvent 
+présenter des corrélations significatives avec un état dépressif.
+Objectif
+ 
+L’objectif de ce projet est de mettre 
+en 
+place une application 
+permettant 
+de 
+prédir
+e
+ 
+précoce
+ment 
+une dépression 
+via des données 
+comportementales
+.
+ 
+Cette prédiction est basée sur l’exploration, l’analyse, la modélisation et le nettoyage d’un gros volume de données open data, 
+ensuite
+ 
+l’entraînement et l’évaluation de
+ différents 
+modèles
+ de 
+M
+achine 
+L
+earning 
+afin de
+ 
+choisir
+ le 
+plus performant
+.
+Travail demandé
+Collecter les données 
+(base données, 
+scrapping
+, etc.)
+Explorer et analyser les données pour 
+mieux
+ comprendre 
+l’utilité de chaque 
+attribut
+ 
+et par la suite sélectionner les 
+features
+.  
+Implémenter 
+des algorithmes pour la prédiction
+ 
+d’une dépression 
+Evaluer les résultats de chaque algorithme 
+pour choisir 
+le meilleur modèle
+Implémenter une application 
+web
+ 
+qui 
+utilise le modèle 
+sélectionné pour 
+prédire 
+une 
+dépression
+Livrable
+Code source et démonstration

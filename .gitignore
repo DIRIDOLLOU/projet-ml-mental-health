@@ -1,0 +1,22 @@
+# Environnement virtuel
+.venv/
+venv/
+env/
+
+# Cache Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Base de données Neo4j (binaires lourds)
+bonus/archive/
+
+# VS Code
+.vscode/
+
+# Variables d'environnement
+.env
+
+# OS
+.DS_Store
+Thumbs.db

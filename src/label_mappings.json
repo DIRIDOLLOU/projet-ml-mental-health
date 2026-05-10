@@ -1,0 +1,216 @@
+{
+  "How many employees does your company or organization have?": {
+    "1-5": 0,
+    "100-500": 1,
+    "26-100": 2,
+    "500-1000": 3,
+    "6-25": 4,
+    "More than 1000": 5
+  },
+  "Does your employer provide mental health benefits as part of healthcare coverage?": {
+    "I don't know": 0,
+    "No": 1,
+    "Not eligible for coverage / N/A": 2,
+    "Yes": 3
+  },
+  "Do you know the options for mental health care available under your employer-provided coverage?": {
+    "I am not sure": 0,
+    "No": 1,
+    "Yes": 2
+  },
+  "Has your employer ever formally discussed mental health (for example, as part of a wellness campaign or other official communication)?": {
+    "I don't know": 0,
+    "No": 1,
+    "Yes": 2
+  },
+  "Does your employer offer resources to learn more about mental health concerns and options for seeking help?": {
+    "I don't know": 0,
+    "No": 1,
+    "Yes": 2
+  },
+  "Is your anonymity protected if you choose to take advantage of mental health or substance abuse treatment resources provided by your employer?": {
+    "I don't know": 0,
+    "No": 1,
+    "Yes": 2
+  },
+  "If a mental health issue prompted you to request a medical leave from work, asking for that leave would be:": {
+    "I don't know": 0,
+    "Neither easy nor difficult": 1,
+    "Somewhat difficult": 2,
+    "Somewhat easy": 3,
+    "Very difficult": 4,
+    "Very easy": 5
+  },
+  "Do you think that discussing a mental health disorder with your employer would have negative consequences?": {
+    "Maybe": 0,
+    "No": 1,
+    "Yes": 2
+  },
+  "Do you think that discussing a physical health issue with your employer would have negative consequences?": {
+    "Maybe": 0,
+    "No": 1,
+    "Yes": 2
+  },
+  "Would you feel comfortable discussing a mental health disorder with your coworkers?": {
+    "Maybe": 0,
+    "No": 1,
+    "Yes": 2
+  },
+  "Would you feel comfortable discussing a mental health disorder with your direct supervisor(s)?": {
+    "Maybe": 0,
+    "No": 1,
+    "Yes": 2
+  },
+  "Do you feel that your employer takes mental health as seriously as physical health?": {
+    "I don't know": 0,
+    "No": 1,
+    "Yes": 2
+  },
+  "Have you heard of or observed negative consequences for co-workers who have been open about mental health issues in your workplace?": {
+    "No": 0,
+    "Yes": 1
+  },
+  "Have your previous employers provided mental health benefits?": {
+    "I don't know": 0,
+    "No, none did": 1,
+    "Some did": 2,
+    "Yes, they all did": 3
+  },
+  "Were you aware of the options for mental health care provided by your previous employers?": {
+    "I was aware of some": 0,
+    "N/A (not currently aware)": 1,
+    "No, I only became aware later": 2,
+    "Yes, I was aware of all of them": 3
+  },
+  "Did your previous employers ever formally discuss mental health (as part of a wellness campaign or other official communication)?": {
+    "I don't know": 0,
+    "None did": 1,
+    "Some did": 2,
+    "Yes, they all did": 3
+  },
+  "Did your previous employers provide resources to learn more about mental health issues and how to seek help?": {
+    "None did": 0,
+    "Some did": 1,
+    "Yes, they all did": 2
+  },
+  "Was your anonymity protected if you chose to take advantage of mental health or substance abuse treatment resources with previous employers?": {
+    "I don't know": 0,
+    "No": 1,
+    "Sometimes": 2,
+    "Yes, always": 3
+  },
+  "Do you think that discussing a mental health disorder with previous employers would have negative consequences?": {
+    "I don't know": 0,
+    "None of them": 1,
+    "Some of them": 2,
+    "Yes, all of them": 3
+  },
+  "Do you think that discussing a physical health issue with previous employers would have negative consequences?": {
+    "None of them": 0,
+    "Some of them": 1,
+    "Yes, all of them": 2
+  },
+  "Would you have been willing to discuss a mental health issue with your previous co-workers?": {
+    "No, at none of my previous employers": 0,
+    "Some of my previous employers": 1,
+    "Yes, at all of my previous employers": 2
+  },
+  "Would you have been willing to discuss a mental health issue with your direct supervisor(s)?": {
+    "I don't know": 0,
+    "No, at none of my previous employers": 1,
+    "Some of my previous employers": 2,
+    "Yes, at all of my previous employers": 3
+  },
+  "Did you feel that your previous employers took mental health as seriously as physical health?": {
+    "I don't know": 0,
+    "None did": 1,
+    "Some did": 2,
+    "Yes, they all did": 3
+  },
+  "Did you hear of or observe negative consequences for co-workers with mental health issues in your previous workplaces?": {
+    "None of them": 0,
+    "Some of them": 1,
+    "Yes, all of them": 2
+  },
+  "Would you be willing to bring up a physical health issue with a potential employer in an interview?": {
+    "Maybe": 0,
+    "No": 1,
+    "Yes": 2
+  },
+  "Would you bring up a mental health issue with a potential employer in an interview?": {
+    "Maybe": 0,
+    "No": 1,
+    "Yes": 2
+  },
+  "Do you feel that being identified as a person with a mental health issue would hurt your career?": {
+    "Maybe": 0,
+    "No, I don't think it would": 1,
+    "No, it has not": 2,
+    "Yes, I think it would": 3,
+    "Yes, it has": 4
+  },
+  "Do you think that team members/co-workers would view you more negatively if they knew you suffered from a mental health issue?": {
+    "Maybe": 0,
+    "No, I don't think they would": 1,
+    "No, they do not": 2,
+    "Yes, I think they would": 3,
+    "Yes, they do": 4
+  },
+  "How willing would you be to share with friends and family that you have a mental illness?": {
+    "Neutral": 0,
+    "Not applicable to me (I do not have a mental illness)": 1,
+    "Not open at all": 2,
+    "Somewhat not open": 3,
+    "Somewhat open": 4,
+    "Very open": 5
+  },
+  "Have you observed or experienced an unsupportive or badly handled response to a mental health issue in your current or previous workplace?": {
+    "Maybe/Not sure": 0,
+    "No": 1,
+    "Yes, I experienced": 2,
+    "Yes, I observed": 3
+  },
+  "Do you have a family history of mental illness?": {
+    "I don't know": 0,
+    "No": 1,
+    "Yes": 2
+  },
+  "Have you had a mental health disorder in the past?": {
+    "Maybe": 0,
+    "No": 1,
+    "Yes": 2
+  },
+  "Do you currently have a mental health disorder?": {
+    "Maybe": 0,
+    "No": 1,
+    "Yes": 2
+  },
+  "Have you been diagnosed with a mental health condition by a medical professional?": {
+    "No": 0,
+    "Yes": 1
+  },
+  "If you have a mental health issue, do you feel that it interferes with your work when being treated effectively?": {
+    "Never": 0,
+    "Not applicable to me": 1,
+    "Often": 2,
+    "Rarely": 3,
+    "Sometimes": 4
+  },
+  "If you have a mental health issue, do you feel that it interferes with your work when NOT being treated effectively?": {
+    "Never": 0,
+    "Not applicable to me": 1,
+    "Often": 2,
+    "Rarely": 3,
+    "Sometimes": 4
+  },
+  "What is your gender?": {
+    "Female": 0,
+    "Male": 1,
+    "Other": 2
+  },
+  "Do you work remotely?": {
+    "Always": 0,
+    "Never": 1,
+    "Sometimes": 2
+  }
+}

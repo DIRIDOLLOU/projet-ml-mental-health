@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head><meta charset="UTF-8"><title>Formulaire: Dépistage Santé Mentale</title></head>
+<body>
+
+<h1>Questionnaire de santé mentale</h1>
+<p>Modèle : Random Forest avec F1 = 0.826. Source data: Mental Health in Tech Survey 2016</p>
+
+<form id="form">
+
+  <p><label>Âge : <input type="number" id="age" value="30" min="15" max="80"></label></p>
+
+  <p><label>Genre :
+    <select id="gender">
+      <option value="0">Femme</option>
+      <option value="1">Homme</option>
+      <option value="2">Autre</option>
+    </select>
+  </label></p>
+
+  <p><label>Antécédents familiaux de maladie mentale ?
+    <select id="family">
+      <option value="0">Je ne sais pas</option>
+      <option value="1">Non</option>
+      <option value="2">Oui</option>
+    </select>
+  </label></p>
+
+  <p><label>À quel point seriez-vous prêt(e) à partager une maladie mentale avec vos proches ?
+    <select id="share_family">
+      <option value="0">Neutre</option>
+      <option value="1">Non applicable</option>
+      <option value="2">Pas du tout ouvert(e)</option>
+      <option value="3">Plutôt fermé(e)</option>
+      <option value="4">Plutôt ouvert(e)</option>
+      <option value="5">Très ouvert(e)</option>
+    </select>
+  </label></p>
+
+  <p><label>Vos anciens employeurs proposaient-ils des avantages en santé mentale ?
+    <select id="prev_benefits">
+      <option value="0">Je ne sais pas</option>
+      <option value="1">Aucun</option>
+      <option value="2">Certains</option>
+      <option value="3">Tous</option>
+    </select>
+  </label></p>
+
+  <p><label>Avez-vous observé des conséquences négatives pour des collègues dans vos anciens postes ?
+    <select id="prev_consequences">
+      <option value="0">Aucun</option>
+      <option value="1">Certains</option>
+      <option value="2">Tous</option>
+    </select>
+  </label></p>
+
+  <p><label>Votre employeur actuel propose-t-il des avantages en santé mentale ?
+    <select id="benefits">
+      <option value="0">Je ne sais pas</option>
+      <option value="1">Non</option>
+      <option value="2">Non éligible</option>
+      <option value="3">Oui</option>
+    </select>
+  </label></p>
+
+  <p><label>Discuter d'un trouble mental avec vos anciens employeurs aurait-il eu des conséquences négatives ?
+    <select id="prev_neg">
+      <option value="0">Je ne sais pas</option>
+      <option value="1">Aucun</option>
+      <option value="2">Certains</option>
+      <option value="3">Tous</option>
+    </select>
+  </label></p>
+
+  <p><label>Connaissez-vous les options de soins en santé mentale de votre employeur ?
+    <select id="know_options">
+      <option value="0">Pas sûr(e)</option>
+      <option value="1">Non</option>
+      <option value="2">Oui</option>
+    </select>
+  </label></p>
+
+  <p><label>Pensez-vous qu'être identifié(e) comme ayant un problème de santé mentale nuirait à votre carrière ?
+    <select id="career">
+      <option value="0">Peut-être</option>
+      <option value="1">Non, je ne pense pas</option>
+      <option value="2">Non, ça n'a pas nui</option>
+      <option value="3">Oui, je pense que oui</option>
+      <option value="4">Oui, ça a nui</option>
+    </select>
+  </label></p>
+
+  <p><label>Votre anonymat était-il protégé chez vos anciens employeurs ?
+    <select id="anon">
+      <option value="0">Je ne sais pas</option>
+      <option value="1">Non</option>
+      <option value="2">Parfois</option>
+      <option value="3">Oui, toujours</option>
+    </select>
+  </label></p>
+
+  <p><label>Vos anciens employeurs fournissaient-ils des ressources sur la santé mentale ?
+    <select id="prev_resources">
+      <option value="0">Aucun</option>
+      <option value="1">Certains</option>
+      <option value="2">Tous</option>
+    </select>
+  </label></p>
+
+  <p><label>Vos anciens employeurs ont-ils formellement abordé la santé mentale ?
+    <select id="prev_discuss">
+      <option value="0">Je ne sais pas</option>
+      <option value="1">Aucun</option>
+      <option value="2">Certains</option>
+      <option value="3">Tous</option>
+    </select>
+  </label></p>
+
+  <p><label>Avez-vous des anciens employeurs ?
+    <select id="prev_employers">
+      <option value="0">Non</option>
+      <option value="1">Oui</option>
+    </select>
+  </label></p>
+
+  <p><label>Vos anciens employeurs prenaient-ils la santé mentale aussi au sérieux que la santé physique ?
+    <select id="prev_serious">
+      <option value="0">Je ne sais pas</option>
+      <option value="1">Aucun</option>
+      <option value="2">Certains</option>
+      <option value="3">Tous</option>
+    </select>
+  </label></p>
+
+  <p><label>Avez-vous observé une mauvaise gestion d'un problème de santé mentale au travail ?
+    <select id="unsupportive">
+      <option value="0">Peut-être</option>
+      <option value="1">Non</option>
+      <option value="2">Oui, j'ai vécu</option>
+      <option value="3">Oui, j'ai observé</option>
+    </select>
+  </label></p>
+
+  <p><label>Avez-vous entendu parler de conséquences négatives pour des collègues ouverts sur leur santé mentale ?
+    <select id="neg_consequences">
+      <option value="0">Non</option>
+      <option value="1">Oui</option>
+    </select>
+  </label></p>
+
+  <p><label>Pensez-vous que vos collègues vous verraient plus négativement s'ils savaient ?
+    <select id="coworkers_neg">
+      <option value="0">Peut-être</option>
+      <option value="1">Non, je ne pense pas</option>
+      <option value="2">Non, ils ne le font pas</option>
+      <option value="3">Oui, je pense que oui</option>
+      <option value="4">Oui, ils le font</option>
+    </select>
+  </label></p>
+
+  <p><label>Votre employeur offre-t-il des ressources sur la santé mentale ?
+    <select id="resources">
+      <option value="0">Je ne sais pas</option>
+      <option value="1">Non</option>
+      <option value="2">Oui</option>
+    </select>
+  </label></p>
+
+  <p><label>Aborderiez-vous un problème de santé mentale avec un employeur potentiel en entretien ?
+    <select id="interview">
+      <option value="0">Peut-être</option>
+      <option value="1">Non</option>
+      <option value="2">Oui</option>
+    </select>
+  </label></p>
+
+  <p><button type="button" onclick="predict()">Analyser</button></p>
+</form>
+
+<hr>
+<div id="result" style="display:none">
+  <h2>Résultat</h2>
+  <p id="result_text"></p>
+  <p id="result_confidence" style="color:gray"></p>
+  <p><em>Résultat informatif uniquement; pas un diagnostic médical.</em></p>
+</div>
+<p id="error" style="color:red;display:none"></p>
+
+<script>
+const COLUMNS = {
+  'family':            'Do you have a family history of mental illness?',
+  'share_family':      'How willing would you be to share with friends and family that you have a mental illness?',
+  'prev_benefits':     'Have your previous employers provided mental health benefits?',
+  'prev_consequences': 'Did you hear of or observe negative consequences for co-workers with mental health issues in your previous workplaces?',
+  'benefits':          'Does your employer provide mental health benefits as part of healthcare coverage?',
+  'prev_neg':          'Do you think that discussing a mental health disorder with previous employers would have negative consequences?',
+  'know_options':      'Do you know the options for mental health care available under your employer-provided coverage?',
+  'career':            'Do you feel that being identified as a person with a mental health issue would hurt your career?',
+  'anon':              'Was your anonymity protected if you chose to take advantage of mental health or substance abuse treatment resources with previous employers?',
+  'prev_resources':    'Did your previous employers provide resources to learn more about mental health issues and how to seek help?',
+  'prev_discuss':      'Did your previous employers ever formally discuss mental health (as part of a wellness campaign or other official communication)?',
+  'prev_employers':    'Do you have previous employers?',
+  'prev_serious':      'Did you feel that your previous employers took mental health as seriously as physical health?',
+  'unsupportive':      'Have you observed or experienced an unsupportive or badly handled response to a mental health issue in your current or previous workplace?',
+  'neg_consequences':  'Have you heard of or observed negative consequences for co-workers who have been open about mental health issues in your workplace?',
+  'coworkers_neg':     'Do you think that team members/co-workers would view you more negatively if they knew you suffered from a mental health issue?',
+  'age':               'What is your age?',
+  'resources':         'Does your employer offer resources to learn more about mental health concerns and options for seeking help?',
+  'interview':         'Would you bring up a mental health issue with a potential employer in an interview?',
+  'gender':            'What is your gender?'
+};
+
+async function predict() {
+  const payload = {};
+  for (const [id, col] of Object.entries(COLUMNS)) {
+    payload[col] = parseFloat(document.getElementById(id).value);
+  }
+  try {
+    const resp = await fetch('/predict', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload)
+    });
+    const data = await resp.json();
+    document.getElementById('result').style.display = 'block';
+    document.getElementById('error').style.display = 'none';
+    if (data.prediction === 1) {
+      document.getElementById('result_text').innerHTML =
+        '<strong>Le modèle prédit que cette personne consulterait un professionnel de santé mentale.</strong>';
+    } else {
+      document.getElementById('result_text').innerHTML =
+        '<strong>Le modèle prédit que cette personne ne consulterait pas de professionnel de santé mentale.</strong>';
+    }
+    document.getElementById('result_confidence').textContent =
+      'Confiance du modèle : ' + data.confidence + '%';
+  } catch(e) {
+    document.getElementById('error').textContent = 'Erreur : ' + e.message;
+    document.getElementById('error').style.display = 'block';
+  }
+}
+</script>
+
+</body>
+</html>
